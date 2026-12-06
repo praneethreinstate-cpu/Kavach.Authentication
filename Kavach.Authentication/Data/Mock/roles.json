@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "description": "Administrator role with full system access",
+    "isActive": true,
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": null,
+    "userRoles": [],
+    "rolePermissions": [
+      {
+        "roleId": 1,
+        "permissionId": 1,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      },
+      {
+        "roleId": 1,
+        "permissionId": 2,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      },
+      {
+        "roleId": 1,
+        "permissionId": 3,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      },
+      {
+        "roleId": 1,
+        "permissionId": 4,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      },
+      {
+        "roleId": 1,
+        "permissionId": 5,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "User",
+    "description": "Regular user role with limited permissions",
+    "isActive": true,
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": null,
+    "userRoles": [],
+    "rolePermissions": [
+      {
+        "roleId": 2,
+        "permissionId": 1,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      },
+      {
+        "roleId": 2,
+        "permissionId": 3,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Developer",
+    "description": "Developer role with development permissions",
+    "isActive": true,
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": null,
+    "userRoles": [],
+    "rolePermissions": [
+      {
+        "roleId": 3,
+        "permissionId": 1,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      },
+      {
+        "roleId": 3,
+        "permissionId": 2,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      },
+      {
+        "roleId": 3,
+        "permissionId": 3,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      }
+    ]
+  }
+]

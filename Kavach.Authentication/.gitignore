@@ -1,0 +1,75 @@
+# Recommended .gitignore entries for Kavach.Authentication
+
+## Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+bin/
+obj/
+out/
+*.app
+*.exe
+*.dll
+*.pdb
+*.metaproj
+
+## Entity Framework Core
+*.db
+*.db-shm
+*.db-wal
+Migrations/
+
+## Dependencies
+packages/
+.nuget/
+
+## Logs
+logs/
+*.log
+
+## User-specific settings
+appsettings.Local.json
+appsettings.*.local.json
+
+## IDE
+.idea/
+*.swp
+*.swo
+*~
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Environment files
+.env
+.env.local
+
+## Runtime files
+runtimes/
+
+## Testing
+TestResults/
+*.trx
+
+## Debug
+.debugInfo
+
+## NuGet
+*.nupkg
+*.snupkg
+
+## Backup files
+*.bak
+*.backup
+*~
+
+## Temporary files
+tmp/
+temp/
+*.tmp

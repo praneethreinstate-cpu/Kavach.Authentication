@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "read",
+    "description": "Permission to read resources",
+    "isActive": true,
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": null,
+    "rolePermissions": []
+  },
+  {
+    "id": 2,
+    "name": "write",
+    "description": "Permission to write/create resources",
+    "isActive": true,
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": null,
+    "rolePermissions": []
+  },
+  {
+    "id": 3,
+    "name": "update",
+    "description": "Permission to update resources",
+    "isActive": true,
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": null,
+    "rolePermissions": []
+  },
+  {
+    "id": 4,
+    "name": "delete",
+    "description": "Permission to delete resources",
+    "isActive": true,
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": null,
+    "rolePermissions": []
+  },
+  {
+    "id": 5,
+    "name": "admin",
+    "description": "Permission to administer system",
+    "isActive": true,
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": null,
+    "rolePermissions": []
+  }
+]

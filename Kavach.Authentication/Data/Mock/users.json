@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@kavach.com",
+    "passwordHash": "IC49C6I6E9X/+UdKI5nFVXsEgKfYzxV+vIYd+sLWEIA=",
+    "firstName": "Admin",
+    "lastName": "User",
+    "isActive": true,
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z",
+    "lastLoginAt": "2024-01-20T10:00:00Z",
+    "userRoles": [
+      {
+        "userId": 1,
+        "roleId": 1,
+        "assignedAt": "2024-01-01T10:00:00Z"
+      }
+    ],
+    "refreshTokens": []
+  },
+  {
+    "id": 2,
+    "username": "user",
+    "email": "user@kavach.com",
+    "passwordHash": "IC49C6I6E9X/+UdKI5nFVXsEgKfYzxV+vIYd+sLWEIA=",
+    "firstName": "John",
+    "lastName": "Doe",
+    "isActive": true,
+    "createdAt": "2024-01-02T10:00:00Z",
+    "updatedAt": "2024-01-16T10:00:00Z",
+    "lastLoginAt": "2024-01-19T10:00:00Z",
+    "userRoles": [
+      {
+        "userId": 2,
+        "roleId": 2,
+        "assignedAt": "2024-01-02T10:00:00Z"
+      }
+    ],
+    "refreshTokens": []
+  },
+  {
+    "id": 3,
+    "username": "developer",
+    "email": "developer@kavach.com",
+    "passwordHash": "IC49C6I6E9X/+UdKI5nFVXsEgKfYzxV+vIYd+sLWEIA=",
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "isActive": true,
+    "createdAt": "2024-01-03T10:00:00Z",
+    "updatedAt": "2024-01-17T10:00:00Z",
+    "lastLoginAt": "2024-01-18T10:00:00Z",
+    "userRoles": [
+      {
+        "userId": 3,
+        "roleId": 3,
+        "assignedAt": "2024-01-03T10:00:00Z"
+      }
+    ],
+    "refreshTokens": []
+  }
+]
